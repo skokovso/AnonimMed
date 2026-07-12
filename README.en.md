@@ -215,21 +215,27 @@ v18.1	20.06.2026	Added "Name Surname" format handling
 v18	20.06.2026	Added "Name Surname" format search
 v17	20.06.2026	Folder structure, geography
 v16	20.06.2026	Three-column GUI, mapping file
+
+
 📄 License
 
-Distributed under the MIT License. See the LICENSE file for details.
+Distributed under the MIT license. See LICENSE file for details.
 📧 Contacts
-Platform	Link
-✉️ Email	skokovso@ya.ru
-🖥️ GitVerse	gitverse.ru/skokovso/MedicalAnonymizer
-🐙 GitHub	github.com/skokovso/MedicalAnonymizer
-🏢 MosHub	hub.mos.ru/skokovso/medicalanonymizer
-🐛 Report an Issue	GitVerse Issues
+
+    ✉️ Email: skokovso@ya.ru
+
+    🖥️ GitVerse: https://gitverse.ru/skokovso/AnonimMed
+
+    🐙 GitHub: https://github.com/skokovso/AnonimMed
+
+    🏢 MosHub: https://hub.mos.ru/skokovso/anonimmed
+
+    🐛 Report an Issue: GitVerse Issues
+
 👨‍💻 Author
 
-Skokov S.O. — transfusion medicine physician, developer
-🙏 Acknowledgments
+Skokov S.O. — transfusion medicine specialist
 
-Thanks to everyone who participated in testing and improving the script!
+
 
 © 2026 Medical Anonymizer. All rights reserved.

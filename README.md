@@ -244,17 +244,28 @@ v18.1	20.06.2026	Обработка формата "Имя Фамилия"
 v18	20.06.2026	Поиск формата "Имя Фамилия"
 v17	20.06.2026	Структура папок, география
 v16	20.06.2026	Трёхколоночный GUI, файл соответствий
-📞 Контакты
 
-По вопросам использования и сообщениям об ошибках:
 
-    Email: support@anonymizer.med
+📄 Лицензия
 
-    GitHub: github.com/your-username/medical-anonymizer
+Распространяется под лицензией MIT. Подробнее см. файл LICENSE.
+📧 Контакты
 
-🙏 Благодарности
+    ✉️ Email: skokovso@ya.ru
 
-Спасибо всем, кто участвовал в тестировании и доработке скрипта!
+    🖥️ GitVerse: https://gitverse.ru/skokovso/AnonimMed
+
+    🐙 GitHub: https://github.com/skokovso/AnonimMed
+
+    🏢 MosHub: https://hub.mos.ru/skokovso/anonimmed
+
+    🐛 Сообщить об ошибке: GitVerse Issues
+
+👨‍💻 Автор
+
+Скоков С.О. — врач-трансфузиолог
+
+
 
 © 2026 Medical Anonymizer. Все права защищены.
 text
